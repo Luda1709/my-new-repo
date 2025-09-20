@@ -1,0 +1,69 @@
+{
+	"id": "26990c23-ea13-4e1d-b9ed-9637f2940eb6",
+	"name": "DevHillel",
+	"values": [
+		{
+			"key": "myUrl",
+			"value": "https://qauto2.forstudy.space/api/",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "userId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "random_mail",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "password",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "randomFirstName",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "randomLastName",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "carMileage",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "randomEmail",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mail",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "pass",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2025-09-20T12:54:21.391Z",
+	"_postman_exported_using": "Postman/11.63.3"
+}

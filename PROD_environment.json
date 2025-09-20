@@ -1,0 +1,15 @@
+{
+	"id": "d7e49d68-d698-42cb-afe0-be2b51b7f2f4",
+	"name": "PROD_Hillel",
+	"values": [
+		{
+			"key": "prod",
+			"value": "https://qauto.forstudy.space/api-docs/#/",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2025-09-20T12:54:35.552Z",
+	"_postman_exported_using": "Postman/11.63.3"
+}
